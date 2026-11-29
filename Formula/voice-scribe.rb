@@ -1,8 +1,8 @@
 class VoiceScribe < Formula
   desc "Local speech-to-text engine and MCP server"
   homepage "https://github.com/nlink-jp/voice-scribe"
-  url "https://github.com/nlink-jp/voice-scribe/releases/download/v0.6.0/voice-scribe-v0.6.0-darwin-arm64.zip"
-  sha256 "3605f7d8269eb73f90688fb01a9180d822c1a430962fc75f9113d18faa6415d3"
+  url "https://github.com/nlink-jp/voice-scribe/releases/download/v0.7.0/voice-scribe-v0.7.0-darwin-arm64.zip"
+  sha256 "c88bd99df93f98fdd65c8fadb02e200246e247c2ab1f7141c1dea3905c6c7d55"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
