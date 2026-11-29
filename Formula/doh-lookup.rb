@@ -1,8 +1,8 @@
 class DohLookup < Formula
   desc "Collect a domain's DNS records over DoH (out-of-band, distinguishable)"
   homepage "https://github.com/nlink-jp/doh-lookup"
-  url "https://github.com/nlink-jp/doh-lookup/releases/download/v0.3.0/doh-lookup-v0.3.0-darwin-arm64.zip"
-  sha256 "a63132dc7239129d345e2964a6bd7e9549e019d1fabbe40e9e48373b2fd9c40a"
+  url "https://github.com/nlink-jp/doh-lookup/releases/download/v0.4.0/doh-lookup-v0.4.0-darwin-arm64.zip"
+  sha256 "566a9d9993cc4f150b5924c66622f67af7eb933573e7046d37e5ab8797f11063"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
