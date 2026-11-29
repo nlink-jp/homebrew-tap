@@ -1,8 +1,8 @@
 class VpnLookup < Formula
   desc "Tell whether an IP is a VPN, proxy, Tor, relay or hosting egress, and whose"
   homepage "https://github.com/nlink-jp/vpn-lookup"
-  url "https://github.com/nlink-jp/vpn-lookup/releases/download/v0.2.0/vpn-lookup-v0.2.0-darwin-arm64.zip"
-  sha256 "9ab262feac6a2baea54cc72efa6736aba47d53ea2356cd719527921921ce6f9c"
+  url "https://github.com/nlink-jp/vpn-lookup/releases/download/v0.3.0/vpn-lookup-v0.3.0-darwin-arm64.zip"
+  sha256 "3d40cfbe1cc19ae20e6073f071f8bff7b49ea84848998cd0177945902db93431"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
