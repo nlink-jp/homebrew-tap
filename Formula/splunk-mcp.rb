@@ -1,8 +1,8 @@
 class SplunkMcp < Formula
   desc "MCP server for Splunk search with exact result counts over the REST API"
   homepage "https://github.com/nlink-jp/splunk-mcp"
-  url "https://github.com/nlink-jp/splunk-mcp/releases/download/v0.5.0/splunk-mcp-v0.5.0-darwin-arm64.zip"
-  sha256 "f909de23157c147be782f96ed2b04a69f8dca767dfed09363063e531e50ee7a9"
+  url "https://github.com/nlink-jp/splunk-mcp/releases/download/v0.6.0/splunk-mcp-v0.6.0-darwin-arm64.zip"
+  sha256 "85326017fe023884a02d4d78d5192d6d31974800ed2192bc68354d2a052f191a"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
