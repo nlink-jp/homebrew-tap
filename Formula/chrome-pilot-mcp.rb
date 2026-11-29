@@ -1,8 +1,8 @@
 class ChromePilotMcp < Formula
   desc "Chrome automation MCP server with no third-party dependencies (CDP direct)"
   homepage "https://github.com/nlink-jp/chrome-pilot-mcp"
-  url "https://github.com/nlink-jp/chrome-pilot-mcp/releases/download/v0.11.0/chrome-pilot-mcp-v0.11.0-darwin-arm64.zip"
-  sha256 "33bb2fe7119068437e06bc809c4ae5af5e25a9ba3f316f8a157b4f48a1beae7f"
+  url "https://github.com/nlink-jp/chrome-pilot-mcp/releases/download/v0.12.0/chrome-pilot-mcp-v0.12.0-darwin-arm64.zip"
+  sha256 "728e6b93ae089e28659a4b0f3bf7ad07059b07fe7da02036ae7ea30b04b2ea6b"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
