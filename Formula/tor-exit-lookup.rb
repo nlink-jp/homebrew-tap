@@ -1,8 +1,8 @@
 class TorExitLookup < Formula
   desc "Check whether an IP address is a Tor Exit node (offline)"
   homepage "https://github.com/nlink-jp/tor-exit-lookup"
-  url "https://github.com/nlink-jp/tor-exit-lookup/releases/download/v0.3.0/tor-exit-lookup-v0.3.0-darwin-arm64.zip"
-  sha256 "d1c0510e63eb45a3ab71db66581641cfb463302163fa313488ed794b58ea822b"
+  url "https://github.com/nlink-jp/tor-exit-lookup/releases/download/v0.4.0/tor-exit-lookup-v0.4.0-darwin-arm64.zip"
+  sha256 "8819cc784f05f2da1db4d30516932f751443f731155db5af81cdca137efd35d1"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
