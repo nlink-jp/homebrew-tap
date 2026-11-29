@@ -1,8 +1,8 @@
 class UrlscanLookup < Formula
   desc "Investigate a suspicious URL via the urlscan.io API (CLI + MCP)"
   homepage "https://github.com/nlink-jp/urlscan-lookup"
-  url "https://github.com/nlink-jp/urlscan-lookup/releases/download/v0.5.0/urlscan-lookup-v0.5.0-darwin-arm64.zip"
-  sha256 "ac90e48e6c1d0380e859adafe14e2b2164ca8afa18a04436583712dbb0b9e6f8"
+  url "https://github.com/nlink-jp/urlscan-lookup/releases/download/v0.6.0/urlscan-lookup-v0.6.0-darwin-arm64.zip"
+  sha256 "1e9345ee064bc6c1a290638d50d235a0cea9f04a81505e99484f90754944a472"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
