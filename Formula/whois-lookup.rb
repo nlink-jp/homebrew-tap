@@ -1,8 +1,8 @@
 class WhoisLookup < Formula
   desc "Look up domain/IP/ASN registration data via RDAP with WHOIS fallback"
   homepage "https://github.com/nlink-jp/whois-lookup"
-  url "https://github.com/nlink-jp/whois-lookup/releases/download/v0.3.0/whois-lookup-v0.3.0-darwin-arm64.zip"
-  sha256 "f08df446d944bf91c795b3dbd5610e2b70f55c29d4ad79c99b3dd8dd6136082a"
+  url "https://github.com/nlink-jp/whois-lookup/releases/download/v0.4.0/whois-lookup-v0.4.0-darwin-arm64.zip"
+  sha256 "fce59c8d6e174096fd681004203e414963b93f1e99ce71f6d7ac36d9b38b1993"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
