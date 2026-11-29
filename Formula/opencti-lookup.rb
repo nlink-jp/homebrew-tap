@@ -1,8 +1,8 @@
 class OpenctiLookup < Formula
   desc "Read-only threat-intelligence lookups against your OpenCTI instance"
   homepage "https://github.com/nlink-jp/opencti-lookup"
-  url "https://github.com/nlink-jp/opencti-lookup/releases/download/v0.2.0/opencti-lookup-v0.2.0-darwin-arm64.zip"
-  sha256 "596baf66363d5a9d49efd63239678dc4e9b198350feed565bec654cfee029d00"
+  url "https://github.com/nlink-jp/opencti-lookup/releases/download/v0.3.0/opencti-lookup-v0.3.0-darwin-arm64.zip"
+  sha256 "c25ea207f953d9bfc14b1b0542887e290e7f0d2f9d262642b807900d26fcd6ee"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
