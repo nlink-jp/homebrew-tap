@@ -1,8 +1,8 @@
 class ReportStudioMcp < Formula
   desc "MCP server that typesets Markdown reports into PDF and Word documents"
   homepage "https://github.com/nlink-jp/report-studio-mcp"
-  url "https://github.com/nlink-jp/report-studio-mcp/releases/download/v0.4.0/report-studio-mcp-v0.4.0-darwin-arm64.zip"
-  sha256 "959aada9d1640b082a705cbc787628dc0c282b267297ac8b206f2271f0b55f1c"
+  url "https://github.com/nlink-jp/report-studio-mcp/releases/download/v0.5.0/report-studio-mcp-v0.5.0-darwin-arm64.zip"
+  sha256 "4e5a6af16e1899dc07227c137342472cb669b1e72d067480f6c14528c1e8b9ae"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
