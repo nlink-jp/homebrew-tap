@@ -1,8 +1,8 @@
 class MacLookup < Formula
   desc "Resolve a MAC address or BSSID to its vendor and address type (offline)"
   homepage "https://github.com/nlink-jp/mac-lookup"
-  url "https://github.com/nlink-jp/mac-lookup/releases/download/v0.4.0/mac-lookup-v0.4.0-darwin-arm64.zip"
-  sha256 "3c4cde59168a3fc668283bc93acc22b5206d73722225b3adafd5f41e78304f74"
+  url "https://github.com/nlink-jp/mac-lookup/releases/download/v0.5.0/mac-lookup-v0.5.0-darwin-arm64.zip"
+  sha256 "7b2c27aed3d879af98de9ad3748902b8ff8c6ee09f04206f28bdab029560ae12"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
