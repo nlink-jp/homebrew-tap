@@ -1,8 +1,8 @@
 class BraveSearch < Formula
   desc "Brave Search API (web, LLM context, answers) as a CLI and MCP server"
   homepage "https://github.com/nlink-jp/brave-search"
-  url "https://github.com/nlink-jp/brave-search/releases/download/v0.2.0/brave-search-v0.2.0-darwin-arm64.zip"
-  sha256 "9b9a97e455fd9bb54b1d864be252909ed17a3a1454650ba9e649797c605fb175"
+  url "https://github.com/nlink-jp/brave-search/releases/download/v0.3.0/brave-search-v0.3.0-darwin-arm64.zip"
+  sha256 "17affcd84d4c211bfe33e8cb9e300c3ebfc9833bfbfca2bd48a76c70ceeb3d92"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
