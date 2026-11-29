@@ -1,8 +1,8 @@
 class VoiceStudioMcp < Formula
   desc "Multi-speaker Japanese speech-synthesis MCP server"
   homepage "https://github.com/nlink-jp/voice-studio-mcp"
-  url "https://github.com/nlink-jp/voice-studio-mcp/releases/download/v0.8.0/voice-studio-mcp-v0.8.0-darwin-arm64.zip"
-  sha256 "8de5a7572e0d63a408136d8863a218c93ac7a1e05b559106933c1f7f479b9321"
+  url "https://github.com/nlink-jp/voice-studio-mcp/releases/download/v0.9.0/voice-studio-mcp-v0.9.0-darwin-arm64.zip"
+  sha256 "50fdab0f521aeb375fb3520ba015361fb10f628562cb3d0bd7b9935524db86bf"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
