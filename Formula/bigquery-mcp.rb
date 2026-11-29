@@ -1,8 +1,8 @@
 class BigqueryMcp < Formula
   desc "Protection-first BigQuery MCP server with a dry-run budget gate and structured errors"
   homepage "https://github.com/nlink-jp/bigquery-mcp"
-  url "https://github.com/nlink-jp/bigquery-mcp/releases/download/v0.2.0/bigquery-mcp-v0.2.0-darwin-arm64.zip"
-  sha256 "5f02e188473beff54b2bb459c391f34ab68e25e065be58f90cda3b8aeb2eb2c7"
+  url "https://github.com/nlink-jp/bigquery-mcp/releases/download/v0.3.0/bigquery-mcp-v0.3.0-darwin-arm64.zip"
+  sha256 "7b6a34e923a3c891aa72e418127c8a52fb382c944c43e78158d2637f40bf7983"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
