@@ -1,8 +1,8 @@
 class OtxLookup < Formula
   desc "Campaign context for an indicator, from OTX community pulses"
   homepage "https://github.com/nlink-jp/otx-lookup"
-  url "https://github.com/nlink-jp/otx-lookup/releases/download/v0.3.0/otx-lookup-v0.3.0-darwin-arm64.zip"
-  sha256 "43a91849f12dd23b67021c0e7561f88476332acbdccd5a89b1e0f1a1c2befc0f"
+  url "https://github.com/nlink-jp/otx-lookup/releases/download/v0.4.0/otx-lookup-v0.4.0-darwin-arm64.zip"
+  sha256 "55e4577fa9723ed7f668272c0823f38cb5fffa908579f0f409dec1c3f65c0a8d"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
