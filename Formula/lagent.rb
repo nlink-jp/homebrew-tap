@@ -1,8 +1,8 @@
 class Lagent < Formula
   desc "Sandboxed coding-agent runtime on a local LLM (LM Studio / Ollama)"
   homepage "https://github.com/nlink-jp/lagent"
-  url "https://github.com/nlink-jp/lagent/releases/download/v0.34.1/lagent-v0.34.1-darwin-arm64.zip"
-  sha256 "491b77cf2b628253f928c9560cbd549711517cfc91a1e0117891b96a6eadf592"
+  url "https://github.com/nlink-jp/lagent/releases/download/v0.34.2/lagent-v0.34.2-darwin-arm64.zip"
+  sha256 "85f128a2bd1e9426894c534c7be048927e029482bc7ad95da59c8998b56798ac"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
