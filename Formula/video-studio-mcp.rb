@@ -1,8 +1,8 @@
 class VideoStudioMcp < Formula
   desc "MCP server compositing page images and audio into a narrated MP4"
   homepage "https://github.com/nlink-jp/video-studio-mcp"
-  url "https://github.com/nlink-jp/video-studio-mcp/releases/download/v0.8.0/video-studio-mcp-v0.8.0-darwin-arm64.zip"
-  sha256 "c9854e3a419dc9e9d274073a08616f1e92d3c4f19f3d5822a9d3ce9807056cc8"
+  url "https://github.com/nlink-jp/video-studio-mcp/releases/download/v0.9.0/video-studio-mcp-v0.9.0-darwin-arm64.zip"
+  sha256 "d1cc35b485b1a71ab8d7e98572f52944ca3bb20694dacf7f18a7b9fc6ef30044"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
