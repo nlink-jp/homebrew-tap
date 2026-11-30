@@ -1,6 +1,6 @@
 cask "gem-usage-lens-gui" do
-  version "0.2.3"
-  sha256 "d7042443c68d0f2c7052519c2756615e98d858a601dc74d13cbe47af307dc4de"
+  version "0.3.0"
+  sha256 "5a88324d7b6669947159d83793cf25f2ba1b774b7cd578729940232decb5e828"
 
   url "https://github.com/nlink-jp/gem-usage-lens-gui/releases/download/v#{version}/gem-usage-lens-gui-v#{version}-darwin-arm64.zip"
   name "gem-usage-lens-gui"
