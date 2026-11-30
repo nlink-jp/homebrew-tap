@@ -1,8 +1,8 @@
 class GemAgent < Formula
   desc "Interactive CLI agent runtime on Vertex AI Gemini"
   homepage "https://github.com/nlink-jp/gem-agent"
-  url "https://github.com/nlink-jp/gem-agent/releases/download/v0.110.2/gem-agent-v0.110.2-darwin-arm64.zip"
-  sha256 "5fa2cb044283612baa38f6c547eb62ff58f2ba25a9497b8e16b39b42a6c45700"
+  url "https://github.com/nlink-jp/gem-agent/releases/download/v0.110.3/gem-agent-v0.110.3-darwin-arm64.zip"
+  sha256 "0ef229d2fa049b159448bddb7faa63bf0eaf3c8a104caac4b991198b62696e70"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
