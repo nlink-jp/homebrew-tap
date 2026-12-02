@@ -1,8 +1,8 @@
 class McpBridge < Formula
   desc "Bridge stdio MCP clients to HTTP servers needing a pre-registered OAuth client"
   homepage "https://github.com/nlink-jp/mcp-bridge"
-  url "https://github.com/nlink-jp/mcp-bridge/releases/download/v0.4.5/mcp-bridge-v0.4.5-darwin-arm64.zip"
-  sha256 "0e5fc824e77f442884fb7997320ecff9cd6e781ae668ea60aa4ec2cfb4022ee3"
+  url "https://github.com/nlink-jp/mcp-bridge/releases/download/v0.5.0/mcp-bridge-v0.5.0-darwin-arm64.zip"
+  sha256 "249d2b5216e75528c65c6d2c42f2f72c66f8fb21f535b45847d9b39c8e069a0f"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
