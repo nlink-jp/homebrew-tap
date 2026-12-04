@@ -1,8 +1,8 @@
 class AgentReport < Formula
   desc "Usage summary of gem-agent and lagent sessions to attach to a report"
   homepage "https://github.com/nlink-jp/agent-report"
-  url "https://github.com/nlink-jp/agent-report/releases/download/v0.4.1/agent-report-v0.4.1-darwin-arm64.zip"
-  sha256 "77f4f81ea8c059117c715c04b1fa5f952c75c60be3ddb771829040819e9aab33"
+  url "https://github.com/nlink-jp/agent-report/releases/download/v0.5.0/agent-report-v0.5.0-darwin-arm64.zip"
+  sha256 "4c9438704125f3422da2429b77d16150be3377008853181feadcae41585e27b0"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
