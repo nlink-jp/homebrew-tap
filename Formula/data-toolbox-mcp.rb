@@ -1,8 +1,8 @@
 class DataToolboxMcp < Formula
   desc "MCP server for DuckDB analysis and sandboxed Python execution"
   homepage "https://github.com/nlink-jp/data-toolbox-mcp"
-  url "https://github.com/nlink-jp/data-toolbox-mcp/releases/download/v0.10.0/data-toolbox-mcp-v0.10.0-darwin-arm64.zip"
-  sha256 "bcc48eb47fa10c58a59ca3cff372f5ad7d41f09cafd4d9ef983c4554347811ba"
+  url "https://github.com/nlink-jp/data-toolbox-mcp/releases/download/v0.11.0/data-toolbox-mcp-v0.11.0-darwin-arm64.zip"
+  sha256 "fa30618fa5f486883c6225ae63e203f3ddb4241961a0566a9638987fe8e3d43d"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
