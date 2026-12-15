@@ -15,7 +15,7 @@ brew install nlink-jp/tap/<name>          # CLI tools (formulae)
 brew install --cask nlink-jp/tap/<name>   # GUI apps (casks)
 ```
 
-## Formulae (CLI) — 79
+## Formulae (CLI) — 80
 
 | Formula | Description |
 |---------|-------------|
@@ -28,6 +28,7 @@ brew install --cask nlink-jp/tap/<name>   # GUI apps (casks)
 | `asn-lookup` | Local IP-to-ASN and ASN-to-prefix lookups from the IPinfo Lite database |
 | `bigquery-mcp` | Protection-first BigQuery MCP server with a dry-run budget gate and structured errors |
 | `brave-search` | Brave Search API (web, LLM context, answers) as a CLI and MCP server |
+| `bucket-mcp` | Read-only MCP server for Amazon S3 and Google Cloud Storage |
 | `cert-lookup` | Certificates issued for a domain: issuer, SAN names, revocation, from CT logs |
 | `chrome-pilot-mcp` | Chrome automation MCP server with no third-party dependencies (CDP direct) |
 | `claude-usage-lens` | Token usage and cost analyzer for Claude Code and Cowork logs |
