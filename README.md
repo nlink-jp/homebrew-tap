@@ -15,7 +15,7 @@ brew install nlink-jp/tap/<name>          # CLI tools (formulae)
 brew install --cask nlink-jp/tap/<name>   # GUI apps (casks)
 ```
 
-## Formulae (CLI) — 80
+## Formulae (CLI) — 81
 
 | Formula | Description |
 |---------|-------------|
@@ -71,6 +71,7 @@ brew install --cask nlink-jp/tap/<name>   # GUI apps (casks)
 | `mdv` | Secure single-binary Markdown viewer and file browser |
 | `mermaid-to-png` | Turn a mermaid diagram into a PNG, with no browser |
 | `msg-to-jsonl` | Outlook MSG parser for shell pipelines, emitting JSONL |
+| `nagent` | Agent runtime for Vertex AI Gemini and local LLMs |
 | `opencti-lookup` | Read-only threat-intelligence lookups against your OpenCTI instance |
 | `otx-lookup` | Campaign context for an indicator, from OTX community pulses |
 | `pcap-analyzer-mcp` | MCP server for pcap/pcapng analysis via a containerized, version-pinned tshark |
