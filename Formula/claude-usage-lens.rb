@@ -1,8 +1,8 @@
 class ClaudeUsageLens < Formula
   desc "Token usage and cost analyzer for Claude Code and Cowork logs"
   homepage "https://github.com/nlink-jp/claude-usage-lens"
-  url "https://github.com/nlink-jp/claude-usage-lens/releases/download/v0.9.2/claude-usage-lens-v0.9.2-darwin-arm64.zip"
-  sha256 "98042ba2af65c13cf80c66c262550e2de2fe49375a62dfc0681f9f1476f91bc3"
+  url "https://github.com/nlink-jp/claude-usage-lens/releases/download/v0.10.0/claude-usage-lens-v0.10.0-darwin-arm64.zip"
+  sha256 "2457889f32b3076eee62fcd6c3b982e6ed45b4e79817a2bf540da862e339eb93"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
