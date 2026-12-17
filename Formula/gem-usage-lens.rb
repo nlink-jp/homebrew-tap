@@ -1,8 +1,8 @@
 class GemUsageLens < Formula
   desc "Token usage and cost analyzer for gem-agent session logs (Vertex AI Gemini)"
   homepage "https://github.com/nlink-jp/gem-usage-lens"
-  url "https://github.com/nlink-jp/gem-usage-lens/releases/download/v0.3.2/gem-usage-lens-v0.3.2-darwin-arm64.zip"
-  sha256 "5893fc11b93deaa8c8871b91f893f7a67fd6ba9adcfa8a4db95940a47351fb5f"
+  url "https://github.com/nlink-jp/gem-usage-lens/releases/download/v0.4.0/gem-usage-lens-v0.4.0-darwin-arm64.zip"
+  sha256 "4e9d21cdf17d6c4324fa42eef2e09f798daa2e9240e96b86d00f22030cbd0007"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
