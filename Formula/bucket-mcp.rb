@@ -1,8 +1,8 @@
 class BucketMcp < Formula
   desc "Read-only MCP server for Amazon S3 and Google Cloud Storage"
   homepage "https://github.com/nlink-jp/bucket-mcp"
-  url "https://github.com/nlink-jp/bucket-mcp/releases/download/v0.2.1/bucket-mcp-v0.2.1-darwin-arm64.zip"
-  sha256 "d03994a5ec6e4c5fa09127c5c6146e257e2e1978cd67bee776aa0c8b63f9ea81"
+  url "https://github.com/nlink-jp/bucket-mcp/releases/download/v0.3.0/bucket-mcp-v0.3.0-darwin-arm64.zip"
+  sha256 "eb701e9a5094f94423dac12e0a4a56e9d96bf62285ac73a0e0e8272682edd2ae"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
