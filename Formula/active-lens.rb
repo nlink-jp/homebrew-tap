@@ -1,8 +1,8 @@
 class ActiveLens < Formula
   desc "Content-free activity tracker recording when you work, not what"
   homepage "https://github.com/nlink-jp/active-lens"
-  url "https://github.com/nlink-jp/active-lens/releases/download/v0.8.0/active-lens-v0.8.0-darwin-arm64.zip"
-  sha256 "4ffa3b7bc10e540965f19aea2508ccd621986df22e89d870f2177a6313f0dfcb"
+  url "https://github.com/nlink-jp/active-lens/releases/download/v0.9.0/active-lens-v0.9.0-darwin-arm64.zip"
+  sha256 "23f45fe01534b377d2f75cec9c5914b54cba102ed857655433fb6fcb27d79bca"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
