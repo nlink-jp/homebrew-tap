@@ -1,6 +1,6 @@
 cask "image-forge-gui" do
-  version "0.15.0"
-  sha256 "70f5d45648d94bdce93848e81f64a558653477016ba9f5b764c24166a0b621e4"
+  version "0.16.0"
+  sha256 "7704bdd93cc648937847f9333a55f4c9738ddfb097e7345b1aa84427bb483ec1"
 
   url "https://github.com/nlink-jp/image-forge-gui/releases/download/v#{version}/image-forge-gui-v#{version}-darwin-arm64.zip"
   name "image-forge-gui"
