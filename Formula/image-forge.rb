@@ -1,8 +1,8 @@
 class ImageForge < Formula
   desc "Local diffusion image-generation engine and model manager"
   homepage "https://github.com/nlink-jp/image-forge"
-  url "https://github.com/nlink-jp/image-forge/releases/download/v0.34.0/image-forge-v0.34.0-darwin-arm64.zip"
-  sha256 "69aba3c6e0cd57c08865dfef3c12557baf48775520e95c15c32a6a1c8893c118"
+  url "https://github.com/nlink-jp/image-forge/releases/download/v0.35.0/image-forge-v0.35.0-darwin-arm64.zip"
+  sha256 "3550942b2fed822b27ce94b3c82c5d85ff68bdcf553d74866e63647df40cb988"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
