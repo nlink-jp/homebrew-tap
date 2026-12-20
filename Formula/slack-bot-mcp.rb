@@ -1,8 +1,8 @@
 class SlackBotMcp < Formula
   desc "Slack for an AI agent as its own bot: MCP tools and a watch for replies"
   homepage "https://github.com/nlink-jp/slack-bot-mcp"
-  url "https://github.com/nlink-jp/slack-bot-mcp/releases/download/v0.1.0/slack-bot-mcp-v0.1.0-darwin-arm64.zip"
-  sha256 "21a3ecaab2526b5f38ba4bc9591f282908d3a5331511dfe3e132414cae24ee3b"
+  url "https://github.com/nlink-jp/slack-bot-mcp/releases/download/v0.2.0/slack-bot-mcp-v0.2.0-darwin-arm64.zip"
+  sha256 "d0f7d201cfe61907512905c43c3d242e5244549fea52ddf644ed62493ec2e055"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
