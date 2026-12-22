@@ -1,8 +1,8 @@
 class WebFetch < Formula
   desc "Fetch one URL's readable text from this machine, as a CLI and MCP server"
   homepage "https://github.com/nlink-jp/web-fetch"
-  url "https://github.com/nlink-jp/web-fetch/releases/download/v0.4.0/web-fetch-v0.4.0-darwin-arm64.zip"
-  sha256 "18bdd4dc33b5dfc68d95224fcb8e53d932ec167f1e49143bcf58282a0f64609f"
+  url "https://github.com/nlink-jp/web-fetch/releases/download/v0.4.1/web-fetch-v0.4.1-darwin-arm64.zip"
+  sha256 "873891c672be13227869d1883631d4eb83a72735e812a5525996eaa13ac14f34"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
