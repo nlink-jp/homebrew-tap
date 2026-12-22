@@ -1,6 +1,6 @@
 cask "claude-usage-lens-gui" do
-  version "0.4.5"
-  sha256 "885224ba2182fb5cd6ea792521bb1bfcb358a7639eb2a2f6f57d2040bf54e277"
+  version "0.5.0"
+  sha256 "af6dc9c362f3001ac7906b75f51ce9a31392a0cf1ca3eef097f11a672e901ef0"
 
   url "https://github.com/nlink-jp/claude-usage-lens-gui/releases/download/v#{version}/claude-usage-lens-gui-v#{version}-darwin-arm64.zip"
   name "claude-usage-lens-gui"
