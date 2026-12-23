@@ -1,6 +1,6 @@
 cask "task-clock-gui" do
-  version "0.5.2"
-  sha256 "050345bdc3ffc7963f6054ee64934155d9d3283ec81508da323a45771bc1b19e"
+  version "0.5.4"
+  sha256 "d5dc5600dde3837a7811fd9a169f54732ae1295c2704e8f4a30c40f739772587"
 
   url "https://github.com/nlink-jp/task-clock-gui/releases/download/v#{version}/task-clock-gui-v#{version}-darwin-arm64.zip"
   name "task-clock-gui"
