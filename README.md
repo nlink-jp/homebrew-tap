@@ -101,7 +101,7 @@ brew install --cask nlink-jp/tap/<name>   # GUI apps (casks)
 | `webhook-relay` | Authenticated webhook receiver that writes payloads to GCS |
 | `whois-lookup` | Look up domain/IP/ASN registration data via RDAP with WHOIS fallback |
 
-## Casks (GUI) — 22
+## Casks (GUI) — 23
 
 | Cask | Description |
 |------|-------------|
@@ -116,6 +116,7 @@ brew install --cask nlink-jp/tap/<name>   # GUI apps (casks)
 | `m5-system-panel` | Menu-bar companion that shows CPU, GPU, memory and network on an M5Stack panel |
 | `mail-analyzer-gui` | Drag-and-drop desktop app for suspicious email analysis |
 | `menubar-spacer` | Adjust macOS menu bar icon spacing, with exact restore |
+| `nagent-worker-gui` | Menu-bar view of nagent's autonomous worker: problems, pending decisions and history |
 | `net-meter` | Menu bar meter for one network interface: up/down rate as numbers and a graph |
 | `nvme-lens` | Menu-bar monitor for NVMe SSD temperature and endurance |
 | `quick-translate` | Menu-bar translation tool powered by a local LLM |
