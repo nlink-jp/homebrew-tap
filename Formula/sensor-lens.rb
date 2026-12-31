@@ -1,8 +1,8 @@
 class SensorLens < Formula
   desc "Collect SwitchBot temperature, humidity and CO2 into a local history"
   homepage "https://github.com/nlink-jp/sensor-lens"
-  url "https://github.com/nlink-jp/sensor-lens/releases/download/v0.1.1/sensor-lens-v0.1.1-darwin-arm64.zip"
-  sha256 "502bce8170cf8b45394d1870828a1525e3db72b5d38ba2ed23d38fde2d1ec56a"
+  url "https://github.com/nlink-jp/sensor-lens/releases/download/v0.1.2/sensor-lens-v0.1.2-darwin-arm64.zip"
+  sha256 "0f48db89ee60a950bece340583c78878ce031cba90c64903c42f5d92c33922fc"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
