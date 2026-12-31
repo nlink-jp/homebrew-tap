@@ -61,6 +61,7 @@ brew install --cask nlink-jp/tap/<name>   # GUI apps (casks)
 | `lite-switch` | Natural-language classifier for shell pipelines |
 | `llm-cli` | CLI client for local LLMs via an OpenAI-compatible API |
 | `lookup` | Enrich JSON/JSONL streams by looking up values from tables |
+| `los` | Autonomous workers that do their jobs day and night by rules you set |
 | `mac-lookup` | Resolve a MAC address or BSSID to its vendor and address type (offline) |
 | `mail-analyzer` | Suspicious-email analyzer combining rule indicators and Gemini |
 | `mail-analyzer-local` | Local-LLM email analyzer via an OpenAI-compatible API |
