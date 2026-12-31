@@ -1,8 +1,8 @@
 class GemImage < Formula
   desc "Image generation and editing CLI using Vertex AI Gemini"
   homepage "https://github.com/nlink-jp/gem-image"
-  url "https://github.com/nlink-jp/gem-image/releases/download/v0.5.2/gem-image-v0.5.2-darwin-arm64.zip"
-  sha256 "1882f21b3de7cf23750a9d386bf6ec727a7152be6a7d60749fa6075adbe62243"
+  url "https://github.com/nlink-jp/gem-image/releases/download/v0.5.3/gem-image-v0.5.3-darwin-arm64.zip"
+  sha256 "e0f72cd5691f212ab0bb2de2bf855bc562333c8709dbc19a9559e8b17313a958"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
