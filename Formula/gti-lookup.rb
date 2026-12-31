@@ -1,8 +1,8 @@
 class GtiLookup < Formula
   desc "Curated threat-actor context for an indicator, from Google Threat Intelligence"
   homepage "https://github.com/nlink-jp/gti-lookup"
-  url "https://github.com/nlink-jp/gti-lookup/releases/download/v0.3.0/gti-lookup-v0.3.0-darwin-arm64.zip"
-  sha256 "7aea1a37ed56d2b6b0f3f093254492671651f0c055df1b7af94e16e6edcc4015"
+  url "https://github.com/nlink-jp/gti-lookup/releases/download/v0.3.1/gti-lookup-v0.3.1-darwin-arm64.zip"
+  sha256 "c3adbead05c6dd11bb82b65fcd43ddd2f76a34536b61ba3264eede858ec537d0"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
