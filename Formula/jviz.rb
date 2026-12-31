@@ -1,8 +1,8 @@
 class Jviz < Formula
   desc "Visualize JSON data in the browser from your terminal"
   homepage "https://github.com/nlink-jp/jviz"
-  url "https://github.com/nlink-jp/jviz/releases/download/v1.2.2/jviz-v1.2.2-darwin-arm64.zip"
-  sha256 "ebf622043b4f793728d81ad10042cac42ef0da65cde3499f4641ef024b8cf5b2"
+  url "https://github.com/nlink-jp/jviz/releases/download/v1.2.3/jviz-v1.2.3-darwin-arm64.zip"
+  sha256 "604c3b96393d750d81f92b64b2abb78cb026be870147cb33d1eadad7ad834658"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
