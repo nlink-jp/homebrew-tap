@@ -1,8 +1,8 @@
 class EmlToJsonl < Formula
   desc "EML parser for shell pipelines, emitting headers and body as JSONL"
   homepage "https://github.com/nlink-jp/eml-to-jsonl"
-  url "https://github.com/nlink-jp/eml-to-jsonl/releases/download/v0.6.2/eml-to-jsonl-v0.6.2-darwin-arm64.zip"
-  sha256 "15de7fc65f04c585f786cdc6422f489ca5250e854c602b12dc4859eb72785a5d"
+  url "https://github.com/nlink-jp/eml-to-jsonl/releases/download/v0.6.3/eml-to-jsonl-v0.6.3-darwin-arm64.zip"
+  sha256 "8b358bcc39f83996dc3a6edc2e13f5b99a1d62dedaaef887e3313a81deacc005"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
