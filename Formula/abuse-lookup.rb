@@ -1,8 +1,8 @@
 class AbuseLookup < Formula
   desc "Check IP address reputation against the AbuseIPDB API"
   homepage "https://github.com/nlink-jp/abuse-lookup"
-  url "https://github.com/nlink-jp/abuse-lookup/releases/download/v0.5.0/abuse-lookup-v0.5.0-darwin-arm64.zip"
-  sha256 "c892c9c428a27b61f8c8c1876de87747ac1dcfc54388dee2fa3e9da6b87c6ce7"
+  url "https://github.com/nlink-jp/abuse-lookup/releases/download/v0.5.1/abuse-lookup-v0.5.1-darwin-arm64.zip"
+  sha256 "f926d2debce26cef312ed2eea018c0aef0cc0e4fbaa3382bce8ce37841d6c6b1"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
