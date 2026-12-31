@@ -1,8 +1,8 @@
 class JsonToTable < Formula
   desc "Render JSON arrays as text, Markdown, or CSV tables"
   homepage "https://github.com/nlink-jp/json-to-table"
-  url "https://github.com/nlink-jp/json-to-table/releases/download/v1.5.1/json-to-table-v1.5.1-darwin-arm64.zip"
-  sha256 "57d1b04737dcdb0d53cfc9448e865b67da40ff8bbadbd466e02ed437afd1700a"
+  url "https://github.com/nlink-jp/json-to-table/releases/download/v1.5.2/json-to-table-v1.5.2-darwin-arm64.zip"
+  sha256 "021b7275c272db7771120ba16005e6aea89adc707404a22de04228de3fba55e2"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
