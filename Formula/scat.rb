@@ -1,8 +1,8 @@
 class Scat < Formula
   desc "Slack CLI for services using bot credentials"
   homepage "https://github.com/nlink-jp/scat"
-  url "https://github.com/nlink-jp/scat/releases/download/v2.1.2/scat-v2.1.2-darwin-arm64.zip"
-  sha256 "3ea1c925453ea8d5939da44b45bc78d60f43dfd69f5c88d6ef6b70d1b5adac5c"
+  url "https://github.com/nlink-jp/scat/releases/download/v2.1.3/scat-v2.1.3-darwin-arm64.zip"
+  sha256 "1ad6e920d6b746003099b75802c507061280dfb20ebd572216de3b68266b98ce"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
