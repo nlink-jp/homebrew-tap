@@ -1,8 +1,8 @@
 class Lookup < Formula
   desc "Enrich JSON/JSONL streams by looking up values from tables"
   homepage "https://github.com/nlink-jp/lookup"
-  url "https://github.com/nlink-jp/lookup/releases/download/v2.1.1/lookup-v2.1.1-darwin-arm64.zip"
-  sha256 "3eeac59be633de48f43e9facf2aa090d7b1b3a10454d7e092827233b5cf9ca61"
+  url "https://github.com/nlink-jp/lookup/releases/download/v2.1.2/lookup-v2.1.2-darwin-arm64.zip"
+  sha256 "47b03939b654d69770de809e5be0047389340156d0b87e81d0eee4d9c0a6abdd"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
