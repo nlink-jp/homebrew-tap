@@ -1,8 +1,8 @@
 class PcapAnalyzerMcp < Formula
   desc "MCP server for pcap/pcapng analysis via a containerized, version-pinned tshark"
   homepage "https://github.com/nlink-jp/pcap-analyzer-mcp"
-  url "https://github.com/nlink-jp/pcap-analyzer-mcp/releases/download/v0.8.0/pcap-analyzer-mcp-v0.8.0-darwin-arm64.zip"
-  sha256 "82e3941cedf0ee4aed7cb54a418f05446ee0a8629c6f5a19903e53cf4e702cae"
+  url "https://github.com/nlink-jp/pcap-analyzer-mcp/releases/download/v0.8.1/pcap-analyzer-mcp-v0.8.1-darwin-arm64.zip"
+  sha256 "1a52a64e979a30cf83f9be7eee9b521bd032ff5a9700bdcf2025c9c8deb7028b"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
