@@ -1,8 +1,8 @@
 class SplunkCli < Formula
   desc "Run SPL queries and manage search jobs on Splunk"
   homepage "https://github.com/nlink-jp/splunk-cli"
-  url "https://github.com/nlink-jp/splunk-cli/releases/download/v3.0.0/splunk-cli-v3.0.0-darwin-arm64.zip"
-  sha256 "3d4ac4a3b79bc7fe21d1d30ae58fe7c0d116d959745888c679d81fa80d15453a"
+  url "https://github.com/nlink-jp/splunk-cli/releases/download/v3.0.1/splunk-cli-v3.0.1-darwin-arm64.zip"
+  sha256 "7280efcd6286ab4a23bc8d0f0c69ac82a44fe00b811a6ec76013a631ffa9d3b9"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
