@@ -1,8 +1,8 @@
 class Swrite < Formula
   desc "Post messages and files to Slack from your terminal"
   homepage "https://github.com/nlink-jp/swrite"
-  url "https://github.com/nlink-jp/swrite/releases/download/v0.5.1/swrite-v0.5.1-darwin-arm64.zip"
-  sha256 "b31ae251ee281a0ba94e77f178a1b778fa476290d47545c38e3ca8bedd47fe26"
+  url "https://github.com/nlink-jp/swrite/releases/download/v0.5.2/swrite-v0.5.2-darwin-arm64.zip"
+  sha256 "260086bb0997c6eeba176f02dc9baf0f7b433586dad464323ecd308a755d5cae"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
