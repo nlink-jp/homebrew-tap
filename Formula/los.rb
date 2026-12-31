@@ -1,8 +1,8 @@
 class Los < Formula
   desc "Autonomous workers that do their jobs day and night by rules you set"
   homepage "https://github.com/nlink-jp/los"
-  url "https://github.com/nlink-jp/los/releases/download/v0.1.1/los-v0.1.1-darwin-arm64.zip"
-  sha256 "8635e792be453f20093c3f74234724979157b49d0889d1486a9c1c5e93c5ef1d"
+  url "https://github.com/nlink-jp/los/releases/download/v0.1.2/los-v0.1.2-darwin-arm64.zip"
+  sha256 "422858a127e1d03b498f62c988ec71842bb86fa2efeb4cd660653213e2cc2df9"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
