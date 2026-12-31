@@ -1,8 +1,8 @@
 class Stail < Formula
   desc "Read-only Slack CLI that streams and exports messages like tail -f"
   homepage "https://github.com/nlink-jp/stail"
-  url "https://github.com/nlink-jp/stail/releases/download/v0.6.1/stail-v0.6.1-darwin-arm64.zip"
-  sha256 "294c5e0afbc23bdb7911285e664f0b1a419ecde6e5bad4e0dab8821d9902130a"
+  url "https://github.com/nlink-jp/stail/releases/download/v0.6.2/stail-v0.6.2-darwin-arm64.zip"
+  sha256 "c755427eefde00287958e099abf4b26f5c05b5a8071f4cebed218d3226946221"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
