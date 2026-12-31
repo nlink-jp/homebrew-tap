@@ -1,8 +1,8 @@
 class SlackRouter < Formula
   desc "Route Slack slash-commands with a cron-like approach"
   homepage "https://github.com/nlink-jp/slack-router"
-  url "https://github.com/nlink-jp/slack-router/releases/download/v0.4.1/slack-router-v0.4.1-darwin-arm64.zip"
-  sha256 "3c83d467a0e5784f824bc0b8ecbe4ac287b242b9f080bbadac85331163536e3b"
+  url "https://github.com/nlink-jp/slack-router/releases/download/v0.4.3/slack-router-v0.4.3-darwin-arm64.zip"
+  sha256 "f685412b29a17a0a5f5037bc155ed0bd690a1aaf891e67c4293c9eacb4c01615"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
