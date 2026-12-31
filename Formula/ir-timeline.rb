@@ -1,8 +1,8 @@
 class IrTimeline < Formula
   desc "Incident-response timeline recorder with browser UI and SQLite"
   homepage "https://github.com/nlink-jp/ir-timeline"
-  url "https://github.com/nlink-jp/ir-timeline/releases/download/v0.2.1/ir-timeline-v0.2.1-darwin-arm64.zip"
-  sha256 "63914fef777ba6886ccd97a4bb56f6e254ae5540a4443555e874eb691a791713"
+  url "https://github.com/nlink-jp/ir-timeline/releases/download/v0.2.2/ir-timeline-v0.2.2-darwin-arm64.zip"
+  sha256 "923aad6e23eeeb917804fe7568ae3b80ae65d9b205ef7f9ed9f9f1d48073c7ec"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
