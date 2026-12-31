@@ -1,8 +1,8 @@
 class LiteRag < Formula
   desc "RAG CLI for Markdown documents using a local LLM"
   homepage "https://github.com/nlink-jp/lite-rag"
-  url "https://github.com/nlink-jp/lite-rag/releases/download/v0.5.2/lite-rag-v0.5.2-darwin-arm64.zip"
-  sha256 "1d194d6dd2eb5d0a1df0ba99abe4c9a6bd3493bb21bfa4c507b63f73a41e010a"
+  url "https://github.com/nlink-jp/lite-rag/releases/download/v0.5.3/lite-rag-v0.5.3-darwin-arm64.zip"
+  sha256 "e4c004560a47a4843d7ffd81d37994ddee791244de5eed4efbac08e84503698d"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
