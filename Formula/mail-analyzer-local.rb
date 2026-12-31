@@ -1,8 +1,8 @@
 class MailAnalyzerLocal < Formula
   desc "Local-LLM email analyzer via an OpenAI-compatible API"
   homepage "https://github.com/nlink-jp/mail-analyzer-local"
-  url "https://github.com/nlink-jp/mail-analyzer-local/releases/download/v0.6.2/mail-analyzer-local-v0.6.2-darwin-arm64.zip"
-  sha256 "a213fb805aad07a1094118d9219b1950c0463cd941f23cdd156d3fdd9162a7b4"
+  url "https://github.com/nlink-jp/mail-analyzer-local/releases/download/v0.6.3/mail-analyzer-local-v0.6.3-darwin-arm64.zip"
+  sha256 "fc64720f73fc6a8f46389c0ba69dca6e9bf51b6c8a4642d14e4411b51a815140"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
