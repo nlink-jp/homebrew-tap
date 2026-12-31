@@ -1,8 +1,8 @@
 class CertLookup < Formula
   desc "Certificates issued for a domain: issuer, SAN names, revocation, from CT logs"
   homepage "https://github.com/nlink-jp/cert-lookup"
-  url "https://github.com/nlink-jp/cert-lookup/releases/download/v0.3.0/cert-lookup-v0.3.0-darwin-arm64.zip"
-  sha256 "b56fa071627b2acd350ef1021a0740b3f3e427a1eec32e94ca0896aefa935f33"
+  url "https://github.com/nlink-jp/cert-lookup/releases/download/v0.3.1/cert-lookup-v0.3.1-darwin-arm64.zip"
+  sha256 "c9b6b9e3f4b56fa25569145dfdb0f9a0a7fd522f9f188346737d20f6ccada884"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
