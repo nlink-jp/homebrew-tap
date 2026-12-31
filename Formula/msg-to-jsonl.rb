@@ -1,8 +1,8 @@
 class MsgToJsonl < Formula
   desc "Outlook MSG parser for shell pipelines, emitting JSONL"
   homepage "https://github.com/nlink-jp/msg-to-jsonl"
-  url "https://github.com/nlink-jp/msg-to-jsonl/releases/download/v0.6.2/msg-to-jsonl-v0.6.2-darwin-arm64.zip"
-  sha256 "f9a79be84d0de7ed3d3855ed18133473fc6e7a2efc840f65ba74ea2329c57468"
+  url "https://github.com/nlink-jp/msg-to-jsonl/releases/download/v0.6.3/msg-to-jsonl-v0.6.3-darwin-arm64.zip"
+  sha256 "057080e4ae17ac8b1fbdf2ea86952af1bb6bff431766f945b239f23538064b6c"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
