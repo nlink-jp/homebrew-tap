@@ -1,8 +1,8 @@
 class DataAnalyzer < Formula
   desc "Large-scale JSON/JSONL analysis CLI using local LLMs"
   homepage "https://github.com/nlink-jp/data-analyzer"
-  url "https://github.com/nlink-jp/data-analyzer/releases/download/v0.5.0/data-analyzer-v0.5.0-darwin-arm64.zip"
-  sha256 "54ce3508ae0fed0747b260caebcc3350266fd864948967412f453aa543c7377c"
+  url "https://github.com/nlink-jp/data-analyzer/releases/download/v0.5.1/data-analyzer-v0.5.1-darwin-arm64.zip"
+  sha256 "16205535b64e3667524a542b5a02baf47f25c0f6d4132744e676bf5e9e5e701c"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
