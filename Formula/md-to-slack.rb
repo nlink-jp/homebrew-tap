@@ -1,8 +1,8 @@
 class MdToSlack < Formula
   desc "Markdown to Slack Block Kit JSON converter"
   homepage "https://github.com/nlink-jp/md-to-slack"
-  url "https://github.com/nlink-jp/md-to-slack/releases/download/v0.2.1/md-to-slack-v0.2.1-darwin-arm64.zip"
-  sha256 "b523cd465856b87f6e0b6ec82fa822439bcd092f18cd5028566049265674988e"
+  url "https://github.com/nlink-jp/md-to-slack/releases/download/v0.2.2/md-to-slack-v0.2.2-darwin-arm64.zip"
+  sha256 "a32aa28d3dc6cc10a00bf364e8deeadbfe3520bbed42dc82a7b9f697f7e35548"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
