@@ -1,8 +1,8 @@
 class Rex < Formula
   desc "Extract and merge fields from text with regular expressions"
   homepage "https://github.com/nlink-jp/rex"
-  url "https://github.com/nlink-jp/rex/releases/download/v1.3.1/rex-v1.3.1-darwin-arm64.zip"
-  sha256 "f735ec51686c230c7346e51f5ae3f8ef76b8ad2a05be3cac16a70b7a1dc45355"
+  url "https://github.com/nlink-jp/rex/releases/download/v1.3.2/rex-v1.3.2-darwin-arm64.zip"
+  sha256 "1203022049d4b01891c4efc87178df7fe48aee92e2a7e26e0b9360676565b0c8"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
