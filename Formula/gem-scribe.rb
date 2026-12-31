@@ -1,8 +1,8 @@
 class GemScribe < Formula
   desc "Cloud speech-to-text CLI and MCP server on Vertex AI Gemini"
   homepage "https://github.com/nlink-jp/gem-scribe"
-  url "https://github.com/nlink-jp/gem-scribe/releases/download/v0.8.0/gem-scribe-v0.8.0-darwin-arm64.zip"
-  sha256 "391e5f6aefb598ac6c356ae5b13b0e789a741c81ca93f340190f567fe457afb7"
+  url "https://github.com/nlink-jp/gem-scribe/releases/download/v0.8.1/gem-scribe-v0.8.1-darwin-arm64.zip"
+  sha256 "d9590164acbde3bf9a8b2f1f10260245b484ec5335cff83999e615a1f501eab6"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
