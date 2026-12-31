@@ -1,8 +1,8 @@
 class AsnLookup < Formula
   desc "Local IP-to-ASN and ASN-to-prefix lookups from the IPinfo Lite database"
   homepage "https://github.com/nlink-jp/asn-lookup"
-  url "https://github.com/nlink-jp/asn-lookup/releases/download/v0.5.1/asn-lookup-v0.5.1-darwin-arm64.zip"
-  sha256 "7ad90403554b80b6e13c4f246af7a6e1e2f30fc0d90db7ae3db33fdc6448a11a"
+  url "https://github.com/nlink-jp/asn-lookup/releases/download/v0.5.2/asn-lookup-v0.5.2-darwin-arm64.zip"
+  sha256 "54db6bd5d38945d1cc2f10e686e72908eec5284ef1d3f120cfc4dec72244678f"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
