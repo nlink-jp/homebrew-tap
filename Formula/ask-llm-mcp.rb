@@ -1,8 +1,8 @@
 class AskLlmMcp < Formula
   desc "MCP server exposing ask_llm(prompt) for OpenAI-compatible endpoints"
   homepage "https://github.com/nlink-jp/ask-llm-mcp"
-  url "https://github.com/nlink-jp/ask-llm-mcp/releases/download/v0.4.0/ask-llm-mcp-v0.4.0-darwin-arm64.zip"
-  sha256 "f81e43fd9f206e839627977e5f8193efac8faee1874f3d9fe76da0e472063f76"
+  url "https://github.com/nlink-jp/ask-llm-mcp/releases/download/v0.4.1/ask-llm-mcp-v0.4.1-darwin-arm64.zip"
+  sha256 "23c373def8632b3ab92c4a6416d6fe837fcb2d9e0de2c2fcdc00bfc7931b36c5"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
