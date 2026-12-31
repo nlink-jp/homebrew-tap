@@ -1,8 +1,8 @@
 class AskGeminiMcp < Formula
   desc "MCP server exposing ask_gemini(prompt) backed by Vertex AI Gemini"
   homepage "https://github.com/nlink-jp/ask-gemini-mcp"
-  url "https://github.com/nlink-jp/ask-gemini-mcp/releases/download/v0.4.0/ask-gemini-mcp-v0.4.0-darwin-arm64.zip"
-  sha256 "0025ae7508b86cd857aa6e9cc5d146fc8b64fd5ecd8492ac81555b8f1d0875be"
+  url "https://github.com/nlink-jp/ask-gemini-mcp/releases/download/v0.4.1/ask-gemini-mcp-v0.4.1-darwin-arm64.zip"
+  sha256 "fac26e13304bb6b024fd9af617478185a6af75b1e97f5a98a71d8e6d334953b8"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
