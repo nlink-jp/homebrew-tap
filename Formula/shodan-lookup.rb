@@ -1,8 +1,8 @@
 class ShodanLookup < Formula
   desc "What an IP exposes to the Internet, read from Shodan"
   homepage "https://github.com/nlink-jp/shodan-lookup"
-  url "https://github.com/nlink-jp/shodan-lookup/releases/download/v0.3.0/shodan-lookup-v0.3.0-darwin-arm64.zip"
-  sha256 "5c53e35b911f957769e0efe69653961cc998e5cd56566c5aa0b0f315cd974e89"
+  url "https://github.com/nlink-jp/shodan-lookup/releases/download/v0.3.1/shodan-lookup-v0.3.1-darwin-arm64.zip"
+  sha256 "ec88acc4f7e95b0b1e5bf415abbf8000d48aa83bc179a6085f8d713deca0060d"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
