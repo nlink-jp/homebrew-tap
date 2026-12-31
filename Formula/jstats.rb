@@ -1,8 +1,8 @@
 class Jstats < Formula
   desc "SPL-style stats aggregations for JSON streams"
   homepage "https://github.com/nlink-jp/jstats"
-  url "https://github.com/nlink-jp/jstats/releases/download/v1.2.1/jstats-v1.2.1-darwin-arm64.zip"
-  sha256 "2656448880d128b78abafefc846b1d03eeebbdc30c7784d0c05a72f1591ff814"
+  url "https://github.com/nlink-jp/jstats/releases/download/v1.2.2/jstats-v1.2.2-darwin-arm64.zip"
+  sha256 "36d9411063800fa935f886cc149d5ee3b717f68075ada291d1470c354aae9d67"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
