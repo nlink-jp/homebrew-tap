@@ -1,8 +1,8 @@
 class CsvToJson < Formula
   desc "Fast CSV-to-JSON converter for shell pipelines"
   homepage "https://github.com/nlink-jp/csv-to-json"
-  url "https://github.com/nlink-jp/csv-to-json/releases/download/v1.1.1/csv-to-json-v1.1.1-darwin-arm64.zip"
-  sha256 "4f5cc7bc7d4f3168932e18dce147a4acbfc34317a98cb1422e9cdcdaa14a4263"
+  url "https://github.com/nlink-jp/csv-to-json/releases/download/v1.2.0/csv-to-json-v1.2.0-darwin-arm64.zip"
+  sha256 "e223615ddd9a68123002bbe8a50e678e06ba138f6e5d8523788c0200a0c433fb"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
