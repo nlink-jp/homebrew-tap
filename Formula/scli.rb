@@ -1,8 +1,8 @@
 class Scli < Formula
   desc "Terminal Slack client for channels, DMs, search, and unread"
   homepage "https://github.com/nlink-jp/scli"
-  url "https://github.com/nlink-jp/scli/releases/download/v1.9.1/scli-v1.9.1-darwin-arm64.zip"
-  sha256 "caf3e965fb1d86bd69cf7c269af705b7544bf2b208c5c394e53ef2ad62b1f154"
+  url "https://github.com/nlink-jp/scli/releases/download/v1.9.2/scli-v1.9.2-darwin-arm64.zip"
+  sha256 "135faf04e0b3b222a4ee7d81dc0cf52b6cb7897be37cb9d6d4ba62f404e3db42"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
