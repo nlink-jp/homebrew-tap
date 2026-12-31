@@ -1,8 +1,8 @@
 class MermaidToPng < Formula
   desc "Turn a mermaid diagram into a PNG, with no browser"
   homepage "https://github.com/nlink-jp/mermaid-to-png"
-  url "https://github.com/nlink-jp/mermaid-to-png/releases/download/v0.1.0/mermaid-to-png-v0.1.0-darwin-arm64.zip"
-  sha256 "16103b9961286b0c54e75e908994c59597b6965734f88d877d2c60ab0e67db11"
+  url "https://github.com/nlink-jp/mermaid-to-png/releases/download/v0.1.1/mermaid-to-png-v0.1.1-darwin-arm64.zip"
+  sha256 "72c3630d841b609b841195ab8abcea7b2584dc94eedc7d72bf67eb7d64f0a22b"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
