@@ -1,6 +1,6 @@
 cask "sensor-lens-gui" do
-  version "0.1.6"
-  sha256 "833b40373e869d7f8e6230753bd2a14d20618318f937a69fb69afa27d393d0cf"
+  version "0.1.7"
+  sha256 "5910277d67a30b445ac2692059ef1c0d7eee3d33d9e795c23cc5461c7605aa15"
 
   url "https://github.com/nlink-jp/sensor-lens-gui/releases/download/v#{version}/sensor-lens-gui-v#{version}-darwin-arm64.zip"
   name "sensor-lens-gui"
