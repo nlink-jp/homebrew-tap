@@ -1,8 +1,8 @@
 class GemSearch < Formula
   desc "Agentic web search CLI using Vertex AI Grounding"
   homepage "https://github.com/nlink-jp/gem-search"
-  url "https://github.com/nlink-jp/gem-search/releases/download/v0.5.2/gem-search-v0.5.2-darwin-arm64.zip"
-  sha256 "c404329a52cc7b8419e328179b0a08876b734f3a64959a2b785a801841e523d5"
+  url "https://github.com/nlink-jp/gem-search/releases/download/v0.5.3/gem-search-v0.5.3-darwin-arm64.zip"
+  sha256 "52e3ef43578fbe577252b831e5ce950f6712c7e056bdaa48ab246fdb88c71e61"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
