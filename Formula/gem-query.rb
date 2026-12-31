@@ -1,8 +1,8 @@
 class GemQuery < Formula
   desc "Natural-language data analysis CLI for DuckDB and SQLite via Gemini"
   homepage "https://github.com/nlink-jp/gem-query"
-  url "https://github.com/nlink-jp/gem-query/releases/download/v0.6.3/gem-query-v0.6.3-darwin-arm64.zip"
-  sha256 "9deb08ada317d4b49eba07228e528aec0096ec765176ed40eaa563de19821bda"
+  url "https://github.com/nlink-jp/gem-query/releases/download/v0.6.4/gem-query-v0.6.4-darwin-arm64.zip"
+  sha256 "37c86933d17c2544e3bfb68050f16c85d4fae5b1844cf74945efb6c586cdfd3c"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
