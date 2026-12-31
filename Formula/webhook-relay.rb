@@ -1,8 +1,8 @@
 class WebhookRelay < Formula
   desc "Authenticated webhook receiver that writes payloads to GCS"
   homepage "https://github.com/nlink-jp/webhook-relay"
-  url "https://github.com/nlink-jp/webhook-relay/releases/download/v0.3.2/webhook-relay-v0.3.2-darwin-arm64.zip"
-  sha256 "599b1f6c3fca266408ac82d25ba2daaae535654455af6504eec5617016ace660"
+  url "https://github.com/nlink-jp/webhook-relay/releases/download/v0.3.3/webhook-relay-v0.3.3-darwin-arm64.zip"
+  sha256 "f68806bb8f58318fbefbca2ea8e5d679be285d60d1f05d978a405e0050cd19ab"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
