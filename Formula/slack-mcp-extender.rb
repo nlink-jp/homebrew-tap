@@ -1,8 +1,8 @@
 class SlackMcpExtender < Formula
   desc "Transparent proxy for the official Slack MCP with file-attachment upload tools"
   homepage "https://github.com/nlink-jp/slack-mcp-extender"
-  url "https://github.com/nlink-jp/slack-mcp-extender/releases/download/v0.6.3/slack-mcp-extender-v0.6.3-darwin-arm64.zip"
-  sha256 "04de42e31845f0994f02541add2a1007512c0ca5c111ae6508c51c953e12a246"
+  url "https://github.com/nlink-jp/slack-mcp-extender/releases/download/v0.6.4/slack-mcp-extender-v0.6.4-darwin-arm64.zip"
+  sha256 "6af94d24d9ec827bd8576d2af2c719d8ebccd6d2a6d560be243f031f840504fa"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
