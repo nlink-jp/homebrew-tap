@@ -1,8 +1,8 @@
 class IcloudRelayLookup < Formula
   desc "Check whether an IP address is an iCloud Private Relay egress IP (offline)"
   homepage "https://github.com/nlink-jp/icloud-relay-lookup"
-  url "https://github.com/nlink-jp/icloud-relay-lookup/releases/download/v0.4.0/icloud-relay-lookup-v0.4.0-darwin-arm64.zip"
-  sha256 "cfdaf29ed36f65cc8e4b1223c5b590b8e48ac7571b5c558e95f8ba46b6dd27f3"
+  url "https://github.com/nlink-jp/icloud-relay-lookup/releases/download/v0.4.1/icloud-relay-lookup-v0.4.1-darwin-arm64.zip"
+  sha256 "0aaf52e7f6da816ae984e4e31fa9e888aec76a3bbbe494ef76ddf871fd76a877"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
