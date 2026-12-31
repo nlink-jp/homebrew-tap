@@ -1,8 +1,8 @@
 class RdnsLookup < Formula
   desc "Look up an IP's domains, a domain's subdomains, and reverse CNAMEs"
   homepage "https://github.com/nlink-jp/rdns-lookup"
-  url "https://github.com/nlink-jp/rdns-lookup/releases/download/v0.5.0/rdns-lookup-v0.5.0-darwin-arm64.zip"
-  sha256 "3559c73c38a4e4668947f2592712ad45cf37a8d55fe728cdff53f384da3a3d68"
+  url "https://github.com/nlink-jp/rdns-lookup/releases/download/v0.5.1/rdns-lookup-v0.5.1-darwin-arm64.zip"
+  sha256 "e41a3d51642102ef20f01d1e2c351ee7b018211aab0aecf68ae9e25b7ae98e32"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
