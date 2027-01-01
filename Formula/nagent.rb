@@ -1,8 +1,8 @@
 class Nagent < Formula
   desc "Agent runtime for Vertex AI Gemini and local LLMs"
   homepage "https://github.com/nlink-jp/nagent"
-  url "https://github.com/nlink-jp/nagent/releases/download/v0.20.0/nagent-v0.20.0-darwin-arm64.zip"
-  sha256 "b7f04ef0fb79641a39aed573a2e2a70d3a6e9d7ac9aa1b20ab19e4477e836a21"
+  url "https://github.com/nlink-jp/nagent/releases/download/v0.20.1/nagent-v0.20.1-darwin-arm64.zip"
+  sha256 "c7b52917e63890590f7c1e9f79278cb9a2720cced850680aceb23875ed481b1b"
   license "MIT"
 
   # Prebuilt, Developer ID signed + Apple-notarized Apple Silicon binary.
